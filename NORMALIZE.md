@@ -9,9 +9,13 @@
 /componentes/layout/ 
  
 - Public:
+
 /faq
+
 /about
+
 /profile
+
 /login
 
 -Private:
